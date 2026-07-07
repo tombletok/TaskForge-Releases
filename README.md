@@ -1,6 +1,5 @@
 # Manual commit from Ubuntu server run (You need to be inside the Git repo folder):
-cd /opt/taskforge/repo
-git pull origin master
+cd /opt/taskforge/repo && git pull origin master
 
 # TaskForge
 

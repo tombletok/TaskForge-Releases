@@ -1,3 +1,7 @@
+# Manual commit from Ubuntu server run (You need to be inside the Git repo folder):
+cd /opt/taskforge/repo
+git pull origin master
+
 # TaskForge
 
 TaskForge-Releases is the public release and documentation repository for TaskForge. The main application source code is currently private while the product is in early development. Official installers, release notes, documentation, and changelogs are published here.

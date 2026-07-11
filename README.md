@@ -6,9 +6,11 @@
 
 TaskForge is a local-first Windows x64 application for recording, editing, saving, and replaying mouse and keyboard workflows. This repository contains public downloads and user-facing release information; the application source code is private.
 
+Visit the official website at [taskforgeautomation.com](https://taskforgeautomation.com).
+
 > **Release status:** v0.6 is prepared but its installer has not yet been uploaded. Check the [release history](https://github.com/tombletok/TaskForge-Releases/releases) for availability.
 
-![TaskForge v0.6 main workspace](assets/screenshots/taskforge-main.png)
+<img src="assets/screenshots/taskforge-main.png" width="100%" alt="TaskForge v0.6 main workspace showing macro library and playback controls" />
 
 ## Features
 
@@ -40,7 +42,7 @@ Preview builds may be unsigned, so Windows can show a reputation or security war
 
 | Settings | Job Editor |
 | --- | --- |
-| ![TaskForge Settings showing global shortcuts and window targeting information](assets/screenshots/taskforge-settings.png) | ![TaskForge Job Editor showing simplified events and recording cleanup](assets/screenshots/taskforge-jobeditor.png) |
+| <img src="assets/screenshots/taskforge-settings.png" width="100%" alt="TaskForge Settings showing global shortcuts and window targeting information" /> | <img src="assets/screenshots/taskforge-jobeditor.png" width="100%" alt="TaskForge Job Editor showing simplified events and recording cleanup" /> |
 
 ## Requirements and limitations
 
@@ -54,6 +56,8 @@ Preview builds may be unsigned, so Windows can show a reputation or security war
 ## Support
 
 Report bugs and request features through [GitHub Issues](https://github.com/tombletok/TaskForge-Releases/issues). Include your Windows version, TaskForge version, expected result, actual result, and reproduction steps.
+
+For downloads and release notes, use the [TaskForge Releases page](https://github.com/tombletok/TaskForge-Releases/releases).
 
 ## Responsible use
 
